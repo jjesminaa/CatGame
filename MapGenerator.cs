@@ -53,7 +53,6 @@ public class MapGenerator : MonoBehaviour
     public float firstObstacleDistance = 50f;
 
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         obstacle1 = GenerateObstacle(player.transform.position.x + firstObstacleDistance);
@@ -130,7 +129,6 @@ public class MapGenerator : MonoBehaviour
         obstacle.transform.position = new Vector3(x, floorTop + groundHeight / 2f, 0f);
     }
 
-    // Update is called once per frame
     void Update()
     {
         Camera cam = Camera.main;
