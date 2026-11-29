@@ -19,13 +19,11 @@ public class Potion : MonoBehaviour
         Destroy(gameObject, 30f);
     }
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         
     }
 
-    // Update is called once per frame
     void Update()
     {
         float y = startY + Mathf.Sin(Time.time * bobSpeed) * bobAmount;
