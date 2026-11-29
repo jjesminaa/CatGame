@@ -50,7 +50,6 @@ public class Player : MonoBehaviour
     public float hitVolume = 1f;
     public float meowVolume = 1f;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         body = GetComponent<Rigidbody2D>();
@@ -67,7 +66,6 @@ public class Player : MonoBehaviour
         }
     }
 
-    // Update is called once per frame
     void FixedUpdate()
     {
         if (gameOver)
